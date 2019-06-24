@@ -14,7 +14,7 @@ Most of the parser functions are within the `parser` object (acting as a namespa
 
 ## Parsing a token
 
-```
+```kotlin
 val tokenParser = parser { token }
 ```
 
@@ -22,7 +22,7 @@ Yep, it's that simple. `tokenParser` will have type `P<Token>` which is an alias
 
 Now, to parse some text using this:
 
-```
+```kotlin
 fun tokenParserTest() {
     println(tokenParser parse "hello")
 }
@@ -32,7 +32,7 @@ Again, super simple. This is, in fact, a little too simple. It's shorthand for a
 
 Now we just need to parse "hello world", and error on other inputs. For this, we'll use the `andThen` operator. It takes in two parsers, and outputs a parser matching the first, then the second, and capturing the result of both in a `Pair`. In other words, `(a: P<A> andThen b: P<B>): P<Pair<A, B>>`. We'll also use the `identifier(value)` function. This matches an identifier with a particular value.
 
-```
+```kotlin
 val tokenParser = parser {
     identifier("hello") andThen identifier("world")
 }
