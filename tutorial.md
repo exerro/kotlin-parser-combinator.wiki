@@ -5,8 +5,8 @@ These are a series of tutorials explaining how to use the library and what it ca
 ### Index
 
 * [Hello world](#hello-world-parser)
-* [Sequences](#Tutorial-sequences)
-* [Streams and tokens](#Tutorial-streams-tokens)
+* [Sequences](Tutorial-sequences)
+* [Streams and tokens](Tutorial-streams-tokens)
 
 # Hello world parser
 
